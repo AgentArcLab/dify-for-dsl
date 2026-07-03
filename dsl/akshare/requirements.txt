@@ -4,7 +4,7 @@
 # 基础科学计算和数据处理库
 numpy==2.1.2
 pandas==2.2.2
-pyarrow==19.0.1
+pyarrow==23.0.1
 scipy==1.15.1
 
 # 数据获取和分析库
@@ -12,7 +12,7 @@ akshare==1.16.42
 tqdm==4.67.1
 
 # 网络和API请求
-requests==2.32.3
+requests==2.33.0
 
 # 日志和系统工具
 loguru==0.7.2
@@ -20,7 +20,7 @@ loguru==0.7.2
 # 其他依赖
 beautifulsoup4==4.12.3
 html5lib==1.1
-lxml==4.9.4
+lxml==6.1.0
 jsonpath==0.82.2
 openpyxl==3.1.5
 uvicorn== 0.34.0
